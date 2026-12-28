@@ -6,6 +6,7 @@ ChocoControl is an engineering project focused on the design and development of 
 
 The system combines material storage, ingredient dosing, weight measurement, mixing, and product transportation into an integrated mechatronic solution.
 
+![ChocoControl](media/terminado.png)
 ---
 
 ## Project Overview

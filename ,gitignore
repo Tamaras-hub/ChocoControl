@@ -1,0 +1,33 @@
+
+# Windows
+Thumbs.db
+Desktop.ini
+~$*
+
+# SolidWorks temporary files
+*.sldprt.bak
+*.sldasm.bak
+*.slddrw.bak
+
+# Arduino
+*.elf
+*.hex
+*.bin
+*.map
+build/
+.cache/
+
+# KiCad temporary files
+*-backups/
+*.lck
+*.kicad_prl
+*.kicad_pro-bak
+*.kicad_sch-bak
+*.kicad_pcb-bak
+
+# IDE and editor
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
